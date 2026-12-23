@@ -1,1 +1,1 @@
-FileSystem.print("Hello, World!");
+alert("Hello, World!");
